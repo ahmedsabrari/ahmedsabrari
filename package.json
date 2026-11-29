@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "file-type": "^21.3.4",
-    "jimp": "^1.6.1",
+    "jimp": "^2.2.0",
     "node-fetch": "^3.3.2"
   }
 }
