@@ -138,11 +138,11 @@
   </g>
 
   <!-- ===== X-axis labels (dynamic) ===== -->
-  <text class="t tick" x="68.0" y="196" text-anchor="middle">09-18</text>
-  <text class="t tick" x="178.1" y="196" text-anchor="middle">10-01</text>
-  <text class="t tick" x="288.1" y="196" text-anchor="middle">10-14</text>
-  <text class="t tick" x="398.2" y="196" text-anchor="middle">10-27</text>
-  <text class="t tick" x="508.3" y="196" text-anchor="middle">11-09</text>
-  <text class="t tick" x="618.3" y="196" text-anchor="middle">11-22</text>
-  <text class="t tick" x="728.4" y="196" text-anchor="middle">12-05</text>
+  <text class="t tick" x="68.0" y="196" text-anchor="middle">09-19</text>
+  <text class="t tick" x="178.1" y="196" text-anchor="middle">10-02</text>
+  <text class="t tick" x="288.1" y="196" text-anchor="middle">10-15</text>
+  <text class="t tick" x="398.2" y="196" text-anchor="middle">10-28</text>
+  <text class="t tick" x="508.3" y="196" text-anchor="middle">11-10</text>
+  <text class="t tick" x="618.3" y="196" text-anchor="middle">11-23</text>
+  <text class="t tick" x="728.4" y="196" text-anchor="middle">12-06</text>
 </svg>
